@@ -1,0 +1,16 @@
+{
+  "name": "Career Mode",
+  "short_name": "Career",
+  "description": "Your body as a hurler's player card: ratings, XP and career level.",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071736",
+  "theme_color": "#0c2a66",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
